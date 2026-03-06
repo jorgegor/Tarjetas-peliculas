@@ -1,0 +1,96 @@
+body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+    min-height: 100vh;
+  }
+
+  .app-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .titulo {
+    color: #fff;
+    font-size: 3.5em;
+    margin-bottom: 40px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-align: center;
+  }
+
+  .contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    gap: 30px;
+    justify-content: center;
+  }
+
+  .tarjeta {
+    background: linear-gradient(135deg, rgba(30, 58, 95, 0.8) 0%, rgba(15, 23, 42, 0.9) 100%);
+    border-radius: 15px;
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    padding: 30px 25px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  }
+
+  .tarjeta .foto {
+    font-size: 4em;
+    margin-bottom: 15px;
+    display: inline-block;
+  }
+
+  .tarjeta h2 {
+    color: #fff;
+    margin: 15px 0 10px 0;
+    font-size: 1.8em;
+    font-weight: 700;
+  }
+
+  .tipo-raza {
+    color: #a5b4fc;
+    margin-bottom: 20px;
+    font-size: 0.95em;
+    font-weight: 500;
+  }
+
+  .badges {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .badge {
+    background: rgba(59, 130, 246, 0.2);
+    color: #60a5fa;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    border: 1px solid rgba(96, 165, 250, 0.3);
+    font-weight: 600;
+  }
+
+  .estado {
+    margin: 15px 0 12px 0;
+    font-size: 0.9em;
+    color: #cbd5e1;
+    font-weight: 500;
+  }
+
+  .btn-vacuna {
+    padding: 10px 20px;
+    border: 2px solid;
+    border-radius: 8px;
+    font-size: 0.85em;
+    font-weight: 700;
+    cursor: pointer;
+    background: transparent;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
